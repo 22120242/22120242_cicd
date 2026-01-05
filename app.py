@@ -3,7 +3,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    return "Hello, this is MSSV Web App!"
+    return "Xin chao toi la 22120242"
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
